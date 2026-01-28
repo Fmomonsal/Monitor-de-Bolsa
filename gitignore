@@ -1,0 +1,18 @@
+# --- Archivos de Sistema (Mac) ---
+.DS_Store
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.virtual-env/
+venv/
+env/
+
+# --- Datos (No subimos los parquets pesados, el código los genera) ---
+*.parquet
+*.csv
+# Excepción: Queremos guardar tu configuración de tickers
+!tickers.csv
+
+# --- Streamlit ---
+.streamlit/
